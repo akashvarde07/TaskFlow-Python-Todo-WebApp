@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "Prepare Python interview questions",
+        "priority": "High",
+        "due_date": "",
+        "category": "Placement",
+        "completed": false,
+        "created_at": "17 Jul 2026, 02:30 PM"
+    },
+    {
+        "id": 2,
+        "title": "Upload project to GitHub",
+        "priority": "Medium",
+        "due_date": "",
+        "category": "Project",
+        "completed": false,
+        "created_at": "17 Jul 2026, 02:32 PM"
+    }
+]
